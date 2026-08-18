@@ -4,4 +4,4 @@
 - [x] Add success, validation, authorization, conflict, and missing-record tests.
 - [x] Add CI, database schema, and required README documentation.
 - [x] Verify browser session workflow.
-- [ ] Verify public repository visibility, default branch, and portfolio ledger entry.
+- [x] Verify public repository visibility, default branch, and portfolio ledger entry.
